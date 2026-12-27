@@ -1,0 +1,1611 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 115,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "deRpPwAACAAJ",
+      "etag": "7le53Rdq+z8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/deRpPwAACAAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publishedDate": "2001",
+        "description": "The Duke of Atreides has been manoeuvred by his arch enemy, Baron Harkonnen, into administering the desert planet of Dune. Although it is almost completely without water, Dune is a planet of fabulous wealth, for it is the only source of a drug prized throughout the Galactic Empire. The Duke and his son, Paul, are expecting treachery and it duly comes - but from a shockingly unexpected place. Then, when Paul succeeds his father, he becomes a catalyst for the native people of Dune, whose knowledge of the ecology of the planet gives them vast power. They have been waiting for a leader like Paul Atreides, a leader who can harness that force...",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0575073349"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780575073340"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 445,
+        "printType": "BOOK",
+        "categories": [
+          "Dune (Imaginary place)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=deRpPwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=deRpPwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=deRpPwAACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=deRpPwAACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=deRpPwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=deRpPwAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The Duke of Atreides has been manoeuvred by his arch enemy, Baron Harkonnen, into administering the desert planet of Dune."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "74t50gEACAAJ",
+      "etag": "kz/u0bdGUg8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/74t50gEACAAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LCCN:65022547"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=74t50gEACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=74t50gEACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=74t50gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=74t50gEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TSlIEQAAQBAJ",
+      "etag": "v47Ebc/HfhA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TSlIEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Frank Herbert's Dune Saga 3-Book Boxed Set",
+        "subtitle": "Dune, Dune Messiah, and Children of Dune",
+        "authors": [
+          "FRANK. HERBERT"
+        ],
+        "publisher": "Penguin Group",
+        "publishedDate": "2025-11-04",
+        "description": "Perfect for longtime fans and new readers alike--a beautiful trade paperback boxed set of the first three novels in Frank Herbert's Dune Saga. In the far future, on a remote planet, an epic adventure awaits. Here are the first three novels of Frank Herbert's magnificent Dune saga--a triumph of the imagination and one of the bestselling science fiction series of all time. Includes Books 1 - 3: DUNE - DUNE MESSIAH - CHILDREN OF DUNE",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593953679"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0593953673"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 706,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TSlIEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TSlIEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=TSlIEQAAQBAJ&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=TSlIEQAAQBAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Frank_Herbert_s_Dune_Saga_3_Book_Boxed_S.html?hl=&id=TSlIEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/Frank_Herbert_s_Dune_Saga_3_Book_Boxed_S-sample-pdf.acsm?id=TSlIEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TSlIEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Dune Messiah: Set on the desert planet Arrakis, a world fully as real and as rich as our own, Dune Messiah continues the story of the man Muad&#39;dib, heir to a power unimaginable, bringing to completion the centuries-old scheme to create a ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "B1hSG45JCX4C",
+      "etag": "zhBl/LMKuGI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/B1hSG45JCX4C",
+      "volumeInfo": {
+        "title": "Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Penguin",
+        "publishedDate": "2005-08-02",
+        "description": "Frank Herbert’s classic masterpiece—a triumph of the imagination and one of the bestselling science fiction novels of all time. Set on the desert planet Arrakis, Dune is the story of Paul Atreides—who would become known as Muad'Dib—and of a great family's ambition to bring to fruition humankind's most ancient and unattainable dream. A stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0441013597"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780441013593"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 548,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 25,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "3.8.10.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=B1hSG45JCX4C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=B1hSG45JCX4C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=B1hSG45JCX4C&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=B1hSG45JCX4C&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=B1hSG45JCX4C"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=B1hSG45JCX4C&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Set on the desert planet Arrakis, Dune is the story of Paul Atreides—who would become known as Muad&#39;Dib—and of a great family&#39;s ambition to bring to fruition humankind&#39;s most ancient and unattainable dream."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-hmtDwAAQBAJ",
+      "etag": "feTERoD2gIQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-hmtDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "subtitle": "Deluxe Edition",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Penguin",
+        "publishedDate": "2019-10-01",
+        "description": "Frank Herbert’s epic masterpiece—a triumph of the imagination and one of the bestselling science fiction novels of all time. This deluxe hardcover edition of Dune includes: · An iconic new cover · A stamped and foiled case featuring a quote from the Litany Against Fear · Stained edges and fully illustrated endpapers · A beautifully designed poster on the interior of the jacket · A redesigned world map of Dune · An updated Introduction by Brian Herbert Set on the desert planet Arrakis, Dune is the story of Paul Atreides, heir to a noble family tasked with ruling an inhospitable world where the only thing of value is the “spice” melange, a drug capable of extending life and enhancing consciousness. Coveted across the known universe, melange is a prize worth killing for... When House Atreides is betrayed, the destruction of Paul’s family will set the boy on a journey toward a destiny greater than he could ever have imagined. And as he evolves into the mysterious man known as Muad’Dib, he will bring to fruition humankind’s most ancient and unattainable dream. A stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction. • DUNE: PART TWO • THE MAJOR MOTION PICTURE Directed by Denis Villeneuve, screenplay by Denis Villeneuve and Jon Spaihts, based on the novel Dune by Frank Herbert • Starring Timothée Chalamet, Zendaya, Rebecca Ferguson, Josh Brolin, Austin Butler, Florence Pugh, Dave Bautista, Christopher Walken, Stephen McKinley Henderson, Léa Seydoux, with Stellan Skarsgård, with Charlotte Rampling, and Javier Bardem",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780593099322"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "059309932X"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 690,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.0.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-hmtDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-hmtDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=-hmtDwAAQBAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=-hmtDwAAQBAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=-hmtDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-hmtDwAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This deluxe hardcover edition of Dune includes: · An iconic new cover · A stamped and foiled case featuring a quote from the Litany Against Fear · Stained edges and fully illustrated endpapers · A beautifully designed poster on the ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ryot4Ag2GGQC",
+      "etag": "hoBWoPHz7dI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ryot4Ag2GGQC",
+      "volumeInfo": {
+        "title": "Chapterhouse: Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Penguin",
+        "publishedDate": "1987",
+        "description": "Fifteen thousand years after Leto II's death, the remnants of the Bene Gesserit contend with the ruthless leaders of an alien culture to forge a new civilization and preserve the best of the Old Empire",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0441102670"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780441102679"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 452,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 5,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ryot4Ag2GGQC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ryot4Ag2GGQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=ryot4Ag2GGQC&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=ryot4Ag2GGQC&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chapterhouse_Dune.html?hl=&id=ryot4Ag2GGQC"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ryot4Ag2GGQC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Fifteen thousand years after Leto II&#39;s death, the remnants of the Bene Gesserit contend with the ruthless leaders of an alien culture to forge a new civilization and preserve the best of the Old Empire"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "RxxwnkPHlfEC",
+      "etag": "kObFzADlFvw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/RxxwnkPHlfEC",
+      "volumeInfo": {
+        "title": "Children of Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Penguin",
+        "publishedDate": "2008-06-03",
+        "description": "Book Three in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time The Children of Dune are twin siblings Leto and Ghanima Atreides, whose father, the Emperor Paul Muad’Dib, disappeared in the desert wastelands of Arrakis nine years ago. Like their father, the twins possess supernormal abilities—making them valuable to their manipulative aunt Alia, who rules the Empire in the name of House Atreides. Facing treason and rebellion on two fronts, Alia’s rule is not absolute. The displaced House Corrino is plotting to regain the throne while the fanatical Fremen are being provoked into open revolt by the enigmatic figure known only as The Preacher. Alia believes that by obtaining the secrets of the twins’ prophetic visions, she can maintain control over her dynasty. But Leto and Ghanima have their own plans for their visions—and their destinies....",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781440630514"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1440630518"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 420,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 8,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.47.50.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=RxxwnkPHlfEC&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=RxxwnkPHlfEC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RxxwnkPHlfEC"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 11.99,
+          "currencyCode": "CAD"
+        },
+        "retailPrice": {
+          "amount": 11.99,
+          "currencyCode": "CAD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=RxxwnkPHlfEC&rdid=book-RxxwnkPHlfEC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "CAD"
+            },
+            "retailPrice": {
+              "amountInMicros": 11990000,
+              "currencyCode": "CAD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/Children_of_Dune-sample-epub.acsm?id=RxxwnkPHlfEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=RxxwnkPHlfEC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Book Three in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time The Children of Dune are twin siblings Leto and Ghanima Atreides, whose father, the Emperor Paul Muad’Dib, disappeared in the desert ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nf5aAAAAMAAJ",
+      "etag": "SoJgbNTHrwg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nf5aAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "subtitle": "House Atreides",
+        "authors": [
+          "Brian Herbert",
+          "Kevin J. Anderson",
+          "Frank Herbert"
+        ],
+        "publisher": "Spectra",
+        "publishedDate": "1999",
+        "description": "A prequel to Frank Herbert's Dune, written by his son, based on a recently found manuscript. It is the story of a paleontologist sent to study the planet Arrakis, home to spices which give longevity.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015048917119"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 632,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 29,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.5.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nf5aAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nf5aAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=nf5aAAAAMAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=nf5aAAAAMAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=nf5aAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nf5aAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "It is the story of a paleontologist sent to study the planet Arrakis, home to spices which give longevity. Frank Herbert&#39;s Dune chronicles became an enduring classic and the bestselling science fiction series of all time."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dzqRv22-7-UC",
+      "etag": "WXFDd0pYwOI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dzqRv22-7-UC",
+      "volumeInfo": {
+        "title": "Mesías de Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "La Factoría de Ideas",
+        "publishedDate": "2012-03-30",
+        "description": "Arrakis es un mundo desierto, en pos del sueño de convertirse en un paraíso, y cuna de mil guerras que se han extendido por todo el universo. Paul Atreides, proclamado doce años antes gobernante de los fremen mediante una guerra santa, es un personaje perturbado por la sombra dominante de su hermana Alia y por el culto a su propia persona y mito. Frente a él se hallan los grandes intereses económicos, políticos y religiosos que sacuden las esferas de influencia del hombre: la CHOAM, la Cofradía Espacial, el Landsraad, la Bene Gesserit... todo ello conformando una poderosa trama conspiratoria.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9788490180181"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "8490180180"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 212,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.3.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dzqRv22-7-UC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dzqRv22-7-UC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.ca/books?id=dzqRv22-7-UC&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=dzqRv22-7-UC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=dzqRv22-7-UC"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 14.23,
+          "currencyCode": "CAD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "CAD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=dzqRv22-7-UC&rdid=book-dzqRv22-7-UC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 14230000,
+              "currencyCode": "CAD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "CAD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/Mes%C3%ADas_de_Dune-sample-epub.acsm?id=dzqRv22-7-UC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/Mes%C3%ADas_de_Dune-sample-pdf.acsm?id=dzqRv22-7-UC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dzqRv22-7-UC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Arrakis es un mundo desierto, en pos del sueño de convertirse en un paraíso, y cuna de mil guerras que se han extendido por todo el universo."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zUbBQgAACAAJ",
+      "etag": "FS7s6tSnaFs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zUbBQgAACAAJ",
+      "volumeInfo": {
+        "title": "Chapter House Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publishedDate": "1985",
+        "description": "A beautiful new hardcover package for the \"exciting and gripping\" (\"Kirkus Reviews\") \"New York Times\" bestselling science fiction classic. The desert planet Arrakis, called Dune, has been destroyed. The remnants of the Old Empire have been consumed by the violent matriarchal cult known as the Honored Matres. Only one faction remains a viable threat to their total conquest-the Bene Gesserit, heirs to Dune's power. Under the leadership of Mother Superior Darwi Odrade, the Bene Gesserit have colonized a green world on the planet Chapterhouse, and are turning it into a desert, mile by scorched mile. And once they've mastered breeding sandworms, the Sisterhood will control the production of the greatest commodity in the known galaxy-the spice Melange. But their true weapon remains a man who has lived countless lifetimes-a man who served under the God Emperor Paul Muad'Dib.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0450058867"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780450058868"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 476,
+        "printType": "BOOK",
+        "categories": [
+          "Dune (Imaginary place)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zUbBQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zUbBQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=zUbBQgAACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=zUbBQgAACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Chapter_House_Dune.html?hl=&id=zUbBQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zUbBQgAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Science fiction-roman."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "f_qWtwEACAAJ",
+      "etag": "hDYj1xl9Cww",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/f_qWtwEACAAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0450057771"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780450057779"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 508,
+        "printType": "BOOK",
+        "categories": [
+          "Dune (Imaginary place)"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=f_qWtwEACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=f_qWtwEACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=f_qWtwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=f_qWtwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MVzOsSFbo6kC",
+      "etag": "RX3WNizde9Q",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MVzOsSFbo6kC",
+      "volumeInfo": {
+        "title": "Children Of Dune",
+        "subtitle": "The inspiration for the blockbuster film",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Hachette UK",
+        "publishedDate": "2010-12-30",
+        "description": "What The Lord of the Rings is to fantasy, Dune is to science fiction. Presenting Children of Dune, the third book in one of the most influential series of all time, which has inspired countless other stories for more than half a century, this is an awe-inspiring world, and a story of truly epic scope. The sand-blasted world of Arrakis has become green, watered and fertile. Old Paul Atreides, who led the desert Fremen to political and religious domination of the galaxy, is gone. But for the children of Dune, the very blossoming of their land contains the seeds of its own destruction. The altered climate is destroying the giant sandworms, and this in turn is disastrous for the planet's economy. Leto and Ghanima, Paul Atreides's twin children and his heirs, can see possible solutions - but fanatics begin to challenge the rule of the all-powerful Atreides empire, and more than economic disaster threatens ... Read the series which inspired the Academy Award-winning and jaw-dropping cinematic events Dune: Part One and Dune: Part Two. A science fiction spectacular like no other, this is a deeply climate conscious novel, and a compelling family saga for the ages. Dune reading order: Dune Dune Messiah Children of Dune God Emperor of Dune Heretics of Dune Chapterhouse Dune",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780575104402"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0575104406"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 517,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 3.5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "3.31.28.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MVzOsSFbo6kC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MVzOsSFbo6kC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=MVzOsSFbo6kC&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=MVzOsSFbo6kC&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Children_Of_Dune.html?hl=&id=MVzOsSFbo6kC"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MVzOsSFbo6kC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Presenting Children of Dune, the third book in one of the most influential series of all time, which has inspired countless other stories for more than half a century, this is an awe-inspiring world, and a story of truly epic scope."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "oTgvJWFmjOoC",
+      "etag": "rYmL5DEenMo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/oTgvJWFmjOoC",
+      "volumeInfo": {
+        "title": "God Emperor of Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Penguin",
+        "publishedDate": "2008-09-02",
+        "description": "Book Four in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time Millennia have passed on Arrakis, and the once-desert planet is green with life. Leto Atreides, the son of the world’s savior, the Emperor Paul Muad’Dib, is still alive but far from human. To preserve humanity’s future, he sacrificed his own by merging with a sandworm, granting him near immortality as God Emperor of Dune for the past thirty-five hundred years. Leto’s rule is not a benevolent one. His transformation has made not only his appearance but his morality inhuman. A rebellion, led by Siona, a member of the Atreides family, has risen to oppose the despot’s rule. But Siona is unaware that Leto’s vision of a Golden Path for humanity requires her to fulfill a destiny she never wanted—or could possibly conceive....",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781440631979"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1440631972"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 404,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 6,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "2.14.13.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=oTgvJWFmjOoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=oTgvJWFmjOoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=oTgvJWFmjOoC&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=oTgvJWFmjOoC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=oTgvJWFmjOoC"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "CAD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "CAD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=oTgvJWFmjOoC&rdid=book-oTgvJWFmjOoC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "CAD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "CAD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/God_Emperor_of_Dune-sample-epub.acsm?id=oTgvJWFmjOoC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=oTgvJWFmjOoC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "To preserve humanity’s future, he sacrificed his own by merging with a sandworm, granting him near immortality as God Emperor of Dune for the past thirty-five hundred years. Leto’s rule is not a benevolent one."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pPM1_cwrUX8C",
+      "etag": "Ro/7it0G5TM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pPM1_cwrUX8C",
+      "volumeInfo": {
+        "title": "The Road to Dune",
+        "authors": [
+          "Kevin J. Anderson",
+          "Brian Herbert",
+          "Frank Herbert"
+        ],
+        "publisher": "Tor Books",
+        "publishedDate": "2008-06-12",
+        "description": "Embark on a Journey Through the Dune Universe with Unpublished Chapters, Original Stories, and a New Novella The Road to Dune is an essential companion for any fan of Frank Herbert's Dune, offering a wealth of insider information and never-before-published content. This collection includes deleted chapters and scenes from Dune and Dune Messiah, correspondence between Frank Herbert and renowned editor John W. Campbell Jr., and \"They Stopped the Moving Sands,\" the article that inspired the Dune saga. Readers will also discover a trove of original material, including excerpts from Frank Herbert's letters chronicling his journey to publish his groundbreaking work and \"Spice Planet,\" an all-new 60,000-word novella by Brian Herbert and Kevin J. Anderson based on Frank Herbert's own outline. The Road to Dune is a must-have addition to any science fiction collection, offering unparalleled insights into the making of the best-selling science fiction novel of all time. Step inside the minds of the creators and explore the rich tapestry of the Dune universe as never before. At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781429924917"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1429924918"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 461,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.6.7.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pPM1_cwrUX8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pPM1_cwrUX8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=pPM1_cwrUX8C&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=pPM1_cwrUX8C&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=pPM1_cwrUX8C"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12.99,
+          "currencyCode": "CAD"
+        },
+        "retailPrice": {
+          "amount": 12.99,
+          "currencyCode": "CAD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=pPM1_cwrUX8C&rdid=book-pPM1_cwrUX8C&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "CAD"
+            },
+            "retailPrice": {
+              "amountInMicros": 12990000,
+              "currencyCode": "CAD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pPM1_cwrUX8C&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This collection includes deleted chapters and scenes from Dune and Dune Messiah, correspondence between Frank Herbert and renowned editor John W. Campbell Jr., and &quot;They Stopped the Moving Sands,&quot; the article that inspired the Dune saga."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "z-D7DwAAQBAJ",
+      "etag": "j1pNddIGRJo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/z-D7DwAAQBAJ",
+      "volumeInfo": {
+        "title": "Dune - Tome 5 Les Hérétiques de Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Robert Laffont",
+        "publishedDate": "2020-09-24",
+        "description": "Le chef-d'œuvre absolu de la science-fiction, adapté au cinéma par Denis Villeneuve. Leto II, le Tyran, l'Empereur-Dieu, est mort depuis des milliers d'années, mais son souvenir est dans toutes les mémoires. Sa disparition a entraîné la Grande Famine et la Dispersion de l'humanité à travers les univers. Pourtant ces désordres ont assuré la survie de l'humanité conformément aux plans du Tyran; et ses Prêtres en tirent argument pour justifier leurs ambitions. Mais la Révérende Mère Taraza sait bien que le pouvoir vient de l'Epice, source de la prescience. La planète Dune, devenue Rakis, restera-t-elle le centre de toutes les intrigues alors que le Bene Tleilax a appris à produire l'Epice sans le secours des vers géants ? Les forces qui se mesurent dans l'ombre sont à l'affût du moindre signe.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9782221127520"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "2221127528"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 587,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=z-D7DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=z-D7DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "fr",
+        "previewLink": "http://books.google.ca/books?id=z-D7DwAAQBAJ&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=15&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=z-D7DwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=z-D7DwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 15.99,
+          "currencyCode": "CAD"
+        },
+        "retailPrice": {
+          "amount": 9.99,
+          "currencyCode": "CAD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=z-D7DwAAQBAJ&rdid=book-z-D7DwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 15990000,
+              "currencyCode": "CAD"
+            },
+            "retailPrice": {
+              "amountInMicros": 9990000,
+              "currencyCode": "CAD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/Dune_Tome_5_Les_H%C3%A9r%C3%A9tiques_de_Dune-sample-epub.acsm?id=z-D7DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/Dune_Tome_5_Les_H%C3%A9r%C3%A9tiques_de_Dune-sample-pdf.acsm?id=z-D7DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=z-D7DwAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Le chef-d&#39;œuvre absolu de la science-fiction, adapté au cinéma par Denis Villeneuve."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nYHUEAAAQBAJ",
+      "etag": "OV/QDfpo4i0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nYHUEAAAQBAJ",
+      "volumeInfo": {
+        "title": "DUNE: The Graphic Novel, Book 3: The Prophet",
+        "authors": [
+          "Brian Herbert",
+          "Kevin J. Anderson",
+          "Frank Herbert"
+        ],
+        "publisher": "Abrams",
+        "publishedDate": "2024-07-16",
+        "description": "The highly anticipated graphic novel adaptation of Frank Herbert’s Dune comes to an epic conclusion in DUNE: The Graphic Novel, Book 3: The Prophet. Be transported to the Dune universe with this visual masterpiece that blends classic science fiction with contemporary comics storytelling. Brian Herbert, son of Frank Herbert, and New York Times bestselling author Kevin J. Anderson conclude their faithful adaptation of the novel Dune with Paul’s manifestation of his great and terrible purpose. The final battle for Arrakis is swiftly approaching. Paul Atriedes has accepted his role as the leader of the Fremen but knows his power over them teeters on the brink—they will either take back their planet or lead a jihad that will consume the entire cosmos. Lady Jessica has become a Reverend Mother and must balance her support of her son with the expectations of the Bene Gesserit Order. Meanwhile, Baron Harkonnen has continued to groom his cunning nephew, Feyd-Rautha, to rule the desert planet. All their destinies collide in an epic finale that will change Arrakis—and the universe—forever.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798887073712"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 212,
+        "printType": "BOOK",
+        "categories": [
+          "Comics & Graphic Novels"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.3.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": true,
+          "containsImageBubbles": true,
+          "epubBubbleVersion": "d0e3bf2309f73c0e_A",
+          "imageBubbleVersion": "d0e3bf2309f73c0e_A"
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nYHUEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nYHUEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=nYHUEAAAQBAJ&printsec=frontcover&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=nYHUEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=nYHUEAAAQBAJ",
+        "seriesInfo": {
+          "kind": "books#volume_series_info",
+          "bookDisplayNumber": "3",
+          "volumeSeries": [
+            {
+              "seriesId": "cI0tGwAAABBclM",
+              "seriesBookType": "COLLECTED_EDITION",
+              "orderNumber": 3
+            }
+          ]
+        }
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 32.99,
+          "currencyCode": "CAD"
+        },
+        "retailPrice": {
+          "amount": 32.99,
+          "currencyCode": "CAD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=nYHUEAAAQBAJ&rdid=book-nYHUEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 32990000,
+              "currencyCode": "CAD"
+            },
+            "retailPrice": {
+              "amountInMicros": 32990000,
+              "currencyCode": "CAD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/DUNE_The_Graphic_Novel_Book_3_The_Prophe-sample-epub.acsm?id=nYHUEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.ca/books/download/DUNE_The_Graphic_Novel_Book_3_The_Prophe-sample-pdf.acsm?id=nYHUEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nYHUEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The highly anticipated graphic novel adaptation of Frank Herbert’s Dune comes to an epic conclusion in DUNE: The Graphic Novel, Book 3: The Prophet."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zjO4stY-tVcC",
+      "etag": "29POmQdRwX0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zjO4stY-tVcC",
+      "volumeInfo": {
+        "title": "Dune",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Berkley",
+        "publishedDate": "1984",
+        "description": "Paul Atreides moves with his family to the planet Dune and is forced into exile when his father's government is overthrown. The first book in the series. Copyright © Libri GmbH. All rights reserved.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "042507160X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780425071601"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 548,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zjO4stY-tVcC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zjO4stY-tVcC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=zjO4stY-tVcC&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=zjO4stY-tVcC&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=zjO4stY-tVcC"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zjO4stY-tVcC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Paul Atreides moves with his family to the planet Dune and is forced into exile when his father&#39;s government is overthrown. The first book in the series. Copyright © Libri GmbH. All rights reserved."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "o1vmzQEACAAJ",
+      "etag": "rfa+9+qOgtI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/o1vmzQEACAAJ",
+      "volumeInfo": {
+        "title": "Heretics of Dune",
+        "subtitle": "The Inspiration for the Blockbuster Film",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Gollancz",
+        "publishedDate": "2021-01-27",
+        "description": "What The Lord of the Rings is to fantasy, Dune is to science fiction. Presenting Heretics of Dune, the fifth book in one of the most influential series of all time, which has inspired countless other stories for more than half a century, this is an awe-inspiring world, and a story of truly epic scope. From Dune to Rakis to Dune, the wheel turns full circle. From burning desert to green and fertile land and on again to burning desert ... the cycle is complete. The people of the Scattering are returning. Amongst them, mysterious and threatening, are the women who call themselves the Honoured Matres, adepts of an ecstatic cult. And on Rakis, become Dune, an ancient prophecy is fulfilled with the coming of the she-sheer, Sheeana ... Read the series which inspired the Academy Award-winning and jaw-dropping cinematic events Dune: Part One (2021) and Dune: Part Two (2024). A science fiction spectacular like no other, this is a deeply climate conscious novel, and a compelling family saga for the ages. Dune reading order: Dune Dune Messiah Children of Dune God Emperor of Dune Heretics of Dune Chapterhouse Dune",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1473233798"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781473233799"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=o1vmzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=o1vmzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=o1vmzQEACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=o1vmzQEACAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Heretics_of_Dune.html?hl=&id=o1vmzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=o1vmzQEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Presenting Heretics of Dune, the fifth book in one of the most influential series of all time, which has inspired countless other stories for more than half a century, this is an awe-inspiring world, and a story of truly epic scope."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hB3Eab03_uwC",
+      "etag": "R9BkaKCbn00",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hB3Eab03_uwC",
+      "volumeInfo": {
+        "title": "Dune Messiah",
+        "authors": [
+          "Frank Herbert"
+        ],
+        "publisher": "Berkley Books",
+        "publishedDate": "1978-05-15",
+        "description": "For use in schools and libraries only. The sisterhood of the Bene Gesserit plots to seize control of the galaxy-wide empire of their supernatural leader.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0425039307"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780425039304"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 264,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hB3Eab03_uwC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hB3Eab03_uwC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=hB3Eab03_uwC&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=hB3Eab03_uwC&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune_Messiah.html?hl=&id=hB3Eab03_uwC"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hB3Eab03_uwC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "For use in schools and libraries only. The sisterhood of the Bene Gesserit plots to seize control of the galaxy-wide empire of their supernatural leader."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vf1aAAAAMAAJ",
+      "etag": "xsPzTm8lXA8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vf1aAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "subtitle": "House Corrino",
+        "authors": [
+          "Brian Herbert",
+          "Kevin J. Anderson",
+          "Frank Herbert"
+        ],
+        "publisher": "Spectra",
+        "publishedDate": "2001",
+        "description": "The triumphant conclusion to the blockbuster trilogy that made science fiction history! In Dune: House Corrino Brian Herbert and Kevin J. Anderson bring us the magnificent final chapter in the unforgettable saga begun in Dune: House Atreides and continued in Dune: House Harkonnen. Here nobles and commoners, soldiers and slaves, wives and courtesans shape the amazing destiny of a tumultuous universe. An epic saga of love and war, crime and politics, religion and revolution, this magnificent novel is a fitting conclusion to a great science fiction trilogy ... and an invaluable addition to the thrilling world of Frank Herbert's immortal Dune. Dune: House Corrino Fearful of losing his precarious hold on the Golden Lion Throne, Shaddam IV, Emperor of a Million Worlds, has devised a radical scheme to develop an alternative to melange, the addictive spice that binds the Imperium together and that can be found only on the desert world of Dune. In subterranean labs on the machine planet Ix, cruel Tleilaxu overlords use slaves and prisoners as part of a horrific plan to manufacture a synthetic form of melange known as amal. If amal can supplant the spice from Dune, it will give Shaddam what he seeks: absolute power. But Duke Leto Atreides, grief-stricken yet unbowed by the tragic death of his son Victor, determined to restore the honor and prestige of his House, has his own plans for Ix. He will free the Ixians from their oppressive conquerors and restore his friend Prince Rhombur, injured scion of the disgraced House Vernius, to his rightful place as Ixian ruler. It is a bold and risky venture, for House Atreides has limited military resources and many ruthlessenemies, including the sadistic Baron Harkonnen, despotic master of Dune. Meanwhile, Duke Leto's consort, the beautiful Lady Jessica, obeying the orders of her superiors in the Bene Gesserit Sisterhood, has conceived a child that the Sisterhood intends to be the penultimate step in the creation of an all-powerful being. Yet what the Sisterhood doesn't know is that the child Jessica is carrying is not the girl they are expecting, but a boy. Jessica's act of disobedience is an act of love -- her attempt to provide her Duke with a male heir to House Atreides -- but an act that, when discovered, could kill both mother and baby. Like the Bene Gesserit, Shaddam Corrino is also concerned with making a plan for the future -- securing his legacy. Blinded by his need for power, the Emperor will launch a plot against Dune, the only natural source of true spice. If he succeeds, his madness will result in a cataclysmic tragedy not even he foresees: the end of space travel, the Imperium, and civilization itself. With Duke Leto and other renegades and revolutionaries fighting to stem the tide of darkness that threatens to engulf their universe, the stage is set for a showdown unlike any seen before.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015053112895"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 520,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 155,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vf1aAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vf1aAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=vf1aAAAAMAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=vf1aAAAAMAAJ&dq=intitle:%22Dune%22+inauthor:%22Frank+Herbert%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dune.html?hl=&id=vf1aAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vf1aAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "An epic saga of love and war, crime and politics, religion and revolution, this magnificent novel is a fitting conclusion to a great science fiction trilogy ... and an invaluable addition to the thrilling world of Frank Herbert&#39;s immortal ..."
+      }
+    }
+  ]
+}

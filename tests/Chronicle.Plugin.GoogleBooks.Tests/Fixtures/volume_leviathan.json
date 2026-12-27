@@ -1,0 +1,64 @@
+{
+  "kind": "books#volume",
+  "id": "LMrMoQEACAAJ",
+  "etag": "Udaf31nRWlY",
+  "selfLink": "https://www.googleapis.com/books/v1/volumes/LMrMoQEACAAJ",
+  "volumeInfo": {
+    "title": "Leviathan Wakes",
+    "authors": [
+      "James S. A. Corey"
+    ],
+    "publisher": "Orbit",
+    "publishedDate": "2014-07-17",
+    "description": "The first novel in James S.A. Corey's SF New York Times bestselling Expanse series. Humanity has colonized the solar system - Mars, the Moon, the Asteroid Belt and beyond - but the stars are still out of our reach. Jim Holden is XO of an ice miner making runs from the rings of Saturn to the mining stations of the Belt. When he and his crew stumble upon a derelict ship, The Scopuli, they find themselves in possession of a secret they never wanted. A secret that someone is willing to kill for - and kill on a scale unfathomable to Jim and his crew. War is brewing in the system unless he can find out who left the ship and why. Detective Miller is looking for a girl. One girl in a system of billions, but her parents have money and money talks. When the trail leads him to The Scopuli and rebel sympathizer Holden, he realizes that this girl may be the key to everything. Holden and Miller must thread the needle between the Earth government, the Outer Planet revolutionaries, and secretive corporations - and the odds are against them. But out in the Belt, the rules are different, and one small ship can change the fate of the universe.",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "0316175188"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9780316175180"
+      }
+    ],
+    "readingModes": {
+      "text": false,
+      "image": false
+    },
+    "pageCount": 662,
+    "printedPageCount": 662,
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "imageLinks": {
+      "smallThumbnail": "http://books.google.com/books/content?id=LMrMoQEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE72FMuefNAP1WlqpYH4EzxXqvcX9Zw63W_Dcemvp59hAFt60gJPOgw7Orcwt-YiNOojllX6iKaR4WE6p-c_5tEqhvJj_AdQayN-bWA6Qe8z3oflUKh_NFXSqWT7l83RDqSLtV4Vq&source=gbs_api",
+      "thumbnail": "http://books.google.com/books/content?id=LMrMoQEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE70gL_6qtYTGqTgErhVgxcOCY6mCIyGvp2JyFx5h4nDpLvqsRilfVhlG0UKb9rdYoqYMcdgltcZnJP1lH1GNFbUV1QrSbO-aqgEHoPuxlw5EcGzPgTfDXry2-5uqRxM_QL1yY6Q9&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.ca/books?id=LMrMoQEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=LMrMoQEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=LMrMoQEACAAJ"
+  },
+  "saleInfo": {
+    "country": "CA",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+  },
+  "accessInfo": {
+    "country": "CA",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+      "isAvailable": false
+    },
+    "pdf": {
+      "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=LMrMoQEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+  }
+}

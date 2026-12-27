@@ -1,4 +1,5 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
+
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
     <Nullable>enable</Nullable>
@@ -6,10 +7,29 @@
     <AssemblyName>Chronicle.Plugin.GoogleBooks</AssemblyName>
     <RootNamespace>Chronicle.Plugin.GoogleBooks</RootNamespace>
     <Version>1.0.0</Version>
-    <Authors>thegoddamnbeckster</Authors>
-    <Description>Chronicle metadata plugin for Google Books.</Description>
+    <Authors>Chronicle Contributors</Authors>
+    <Description>Google Books metadata plugin for Chronicle. Needs a Google Books API key.</Description>
   </PropertyGroup>
+
+  <!-- Chronicle.Plugins.dll is provided by the host at runtime: do NOT copy it to the output. -->
   <ItemGroup>
-    <ProjectReference Include="../../Chronicle/src/Chronicle.Plugins/Chronicle.Plugins.csproj" />
+    <ProjectReference Include="..\Chronicle\src\Chronicle.Plugins\Chronicle.Plugins.csproj" Private="false" ExcludeAssets="runtime" />
   </ItemGroup>
+
+  <ItemGroup>
+    <!-- Loaded by the Chronicle host: pinned to the exact version Chronicle.API resolves, not bundled. -->
+    <PackageReference Include="Serilog" Version="4.3.1" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="tests/**" />
+    <InternalsVisibleTo Include="Chronicle.Plugin.GoogleBooks.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="manifest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>

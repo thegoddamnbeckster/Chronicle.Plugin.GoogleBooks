@@ -1,0 +1,692 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 10,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "LMrMoQEACAAJ",
+      "etag": "JjCnW96wC2s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LMrMoQEACAAJ",
+      "volumeInfo": {
+        "title": "Leviathan Wakes",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publishedDate": "2014-07-17",
+        "description": "When Captain Jim Holden's ice miner stumbles across a derelict, abandoned ship, he uncovers a secret that threatens to throw the entire system into war. Attacked by a stealth ship belonging to the Mars fleet, Holden must find a way to uncover the motives behind the attack, stop a war and find the truth behind a vast conspiracy that threatens the entire human race.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0316175188"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780316175180"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 662,
+        "printType": "BOOK",
+        "categories": [
+          "FICTION"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=LMrMoQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=LMrMoQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=LMrMoQEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=LMrMoQEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leviathan_Wakes.html?hl=&id=LMrMoQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LMrMoQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "When Captain Jim Holden&#39;s ice miner stumbles across a derelict, abandoned ship, he uncovers a secret that threatens to throw the entire system into war."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NjpfzgEACAAJ",
+      "etag": "EH34sz2WvXQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NjpfzgEACAAJ",
+      "volumeInfo": {
+        "title": "Leviathan Wakes",
+        "subtitle": "Book 1 of the Expanse (now a Prime Original Series)",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publisher": "Orbit Books",
+        "publishedDate": "2021-09-23",
+        "description": "A special 10th anniversary edition of the New York Times bestselling Leviathan Wakes, the first book that launched theHugo Award-winning Expanse series - now a major TV show.[Bokinfo].",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0356517160"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780356517162"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NjpfzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NjpfzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=NjpfzgEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=NjpfzgEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leviathan_Wakes.html?hl=&id=NjpfzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NjpfzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A special 10th anniversary edition of the New York Times bestselling Leviathan Wakes, the first book that launched theHugo Award-winning Expanse series - now a major TV show.[Bokinfo]."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "AP5ctAEACAAJ",
+      "etag": "VCYFpACd6aI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/AP5ctAEACAAJ",
+      "volumeInfo": {
+        "title": "Leviathan Wakes (Signed)",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publisher": "Orbit",
+        "publishedDate": "2017-10-03",
+        "description": "The first book in the landmark Expanse series, now a major television series from Syfy! Leviathan Wakes is James S. A. Corey's first novel in the epic, New York Times bestselling series the Expanse, a modern masterwork of science fiction where humanity has colonized the solar system. Two hundred years after migrating into space, mankind is in turmoil. When a reluctant ship's captain and washed-up detective find themselves involved in the case of a missing girl, what they discover brings our solar system to the brink of civil war, and exposes the greatest conspiracy in human history. The ExpanseLeviathan WakesCaliban's WarAbaddon's GateCibola BurnNemesis GamesBabylon's Ashes The Expanse Short FictionThe Butcher of Anderson StationGods of RiskThe ChurnThe Vital Abyss",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "031651599X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780316515993"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 592,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=AP5ctAEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=AP5ctAEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leviathan_Wakes_Signed.html?hl=&id=AP5ctAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=AP5ctAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The first book in the landmark Expanse series, now a major television series from Syfy!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2etnzgEACAAJ",
+      "etag": "lLuvLBgQopg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2etnzgEACAAJ",
+      "volumeInfo": {
+        "title": "Leviathan Wakes (10th Anniversary Edition)",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publisher": "Orbit Books",
+        "publishedDate": "2021-09",
+        "description": "Humanity has colonized the solar system -- Mars, the Moon, the Asteroid Belt and beyond -- but the stars are still out of our reach. Jim Holden is XO of an ice miner making runs from the rings of Saturn to the mining stations of the Belt. When he and his crew stumble upon a derelict ship, the Scopuli, they find themselves in possession of a secret they never wanted. A secret that someone is willing to kill for -- and kill on a scale unfathomable to Jim and his crew. War is brewing in the system unless he can find out who left the ship and why. Detective Miller is looking for a girl. One girl in a system of billions, but her parents have money and money talks. When the trail leads him to the Scopuli and rebel sympathizer Holden, he realizes that this girl may be the key to everything. Holden and Miller must thread the needle between the Earth government, the Outer Planet revolutionaries, and secretive corporations -- and the odds are against them. But out in the Belt, the rules are different, and one small ship can change the fate of the universe.--",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0316333425"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780316333429"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2etnzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2etnzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=2etnzgEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=2etnzgEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Leviathan_Wakes_10th_Anniversary_Edition.html?hl=&id=2etnzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2etnzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "When Captain Jim Holden&#39;s ice miner stumbles across the derelict, abandoned ship the Scopuli, he uncovers a secret that threatens to throw the entire system into war."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CsVi0AEACAAJ",
+      "etag": "6QOa0pYsnnY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CsVi0AEACAAJ",
+      "volumeInfo": {
+        "title": "El despertar del Leviatán (the Expanse 1)",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publisher": "B de Bolsillo",
+        "publishedDate": "2024-05-21",
+        "description": "La novela en que se basa la primera temporada de la serie de TV de Syfy The Expanse . Bienvenidos al futuro... La humanidad ha colonizado el Sistema Solar: Marte, la Luna, el cinturón de asteroides y más allá, pero las estrellas aún están fuera de nuestro alcance. Jim Holden es segundo de a bordo de un transportador de hielo que realiza misiones entre los anillos de Saturno y las estaciones mineras del Cinturón. Cuando su tripulación y él se topan con la Scopuli, una nave abandonada, descubren un secreto que desearían no haber encontrado. Un secreto por el que alguien sería capaz de matar, matar a una escala que Jim y su tripulación no imaginan. La guerra en el Sistema Solar está a punto de comenzar, a menos que sean capaces de descubrir quién abandonó la nave y por qué. El inspector Miller busca a una chica. Una chica entre mil millones, pero los padres de ella son gente adinerada, y el dinero lo es todo. Cuando las pistas lo llevan a la Scopuli y a Holden, un simpatizante de los rebeldes, se da cuenta de que aquella chica quizá sea la clave de todo. Holden y Miller deben atar los cabos entre el gobierno de la Tierra, los revolucionarios de los planetas exteriores y corporaciones secretas, y lo tienen todo en su contra. Pero en el Cinturón hay otras reglas, y una pequeña nave puede cambiar el destino del universo. Reseñas: «Hacía tiempo que no leía una space opera tan buena.» George R. R. Martin «El equivalente, en ciencia ficción, de Canción de hielo y fuego .» NPR Books «Magnífico. Una aventura a seguir.» Washington Post «Lo más parecido a una película taquillera de Hollywood enforma de libro.» io9.com «Un gran debut en la space opera , en la tradición de Peter F. Hamilton.» Charles Stross",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8490706719"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788490706718"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CsVi0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CsVi0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.ca/books?id=CsVi0AEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=CsVi0AEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/El_despertar_del_Leviat%C3%A1n_the_Expanse_1.html?hl=&id=CsVi0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CsVi0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;La humanidad ha colonizado el Sistema Solar: Marte, la Luna, el cinturón de asteroides y más allá, pero las estrellas aún están fuera de nuestro alcance."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MpQP0gEACAAJ",
+      "etag": "zXowwZTMPX8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MpQP0gEACAAJ",
+      "volumeInfo": {
+        "title": "The Expanse Boxed Set: Leviathan Wakes, Caliban's War and Abaddon's Gate",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publisher": "Orbit",
+        "publishedDate": "2015-11-03",
+        "description": "The first three novels in James S. A. Corey's New York Times bestselling epic science fiction saga the Expanse - now a major television series. \"Interplanetary adventure the way it ought to be written.\"- George R.R. Martin Humanity has colonized the solar system, but two hundred years after migrating into space, mankind is in turmoil. When a reluctant ship's captain and washed-up detective find themselves involved in the case of a missing girl, what they discover brings our solar system to the brink of civil war, and exposes the greatest conspiracy in human history. Leviathan WakesCaliban's WarAbaddon's Gate",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0316311294"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780316311298"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=MpQP0gEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=MpQP0gEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Expanse_Boxed_Set_Leviathan_Wakes_Ca.html?hl=&id=MpQP0gEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MpQP0gEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The first three novels in James S. A. Corey&#39;s New York Times bestselling epic science fiction saga the Expanse - now a major television series."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "itUQ0QEACAAJ",
+      "etag": "63MM6SFEBZQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/itUQ0QEACAAJ",
+      "volumeInfo": {
+        "title": "James S a Corey Expanse Series 9 Hardcover Collection Set (Leviathan Wakes, War, Abaddon's Gate, Cibola Burn, Nemesis Games, Babylon's Ashes, Persepolis Rising, Tiamats Wrath, Leviathan Falls)",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publishedDate": "2021-11-30",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9798897223312"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=itUQ0QEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=itUQ0QEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/James_S_a_Corey_Expanse_Series_9_Hardcov.html?hl=&id=itUQ0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=itUQ0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pP2_zgEACAAJ",
+      "etag": "VUJ4zlogWSI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pP2_zgEACAAJ",
+      "volumeInfo": {
+        "title": "EXPANSE BOX SET BOOKS 1-3 (LEVIATHAN WAKES, CALIBAN'S WAR, ABADDON'S GATE).",
+        "authors": [
+          "JAMES S. A. COREY"
+        ],
+        "publishedDate": "2022",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0356518906"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780356518909"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pP2_zgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pP2_zgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=pP2_zgEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=pP2_zgEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/EXPANSE_BOX_SET_BOOKS_1_3_LEVIATHAN_WAKE.html?hl=&id=pP2_zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pP2_zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "maIQ0QEACAAJ",
+      "etag": "wlnlQS6mSeE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/maIQ0QEACAAJ",
+      "volumeInfo": {
+        "title": "The Expanse Series,9 Books Collection Set,Leviathan Wakes ,Caliban's War ,Abaddon's Gate ,Cibola Burn ,Nemesis Games,Babylon's Ashes,Persepolis Rising ,Tiamat's Wrath,Leviathan Falls by James S. A. Corey",
+        "authors": [
+          "James S. A. Corey."
+        ],
+        "publishedDate": "2023-02-07",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1637999127"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781637999127"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=maIQ0QEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=maIQ0QEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Expanse_Series_9_Books_Collection_Se.html?hl=&id=maIQ0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=maIQ0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-FVBxAEACAAJ",
+      "etag": "+XCSs6kAvQU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-FVBxAEACAAJ",
+      "volumeInfo": {
+        "title": "The Expanse Hardcover Boxed Set: Leviathan Wakes, Caliban's War, Abaddon's Gate",
+        "subtitle": "Now a Prime Original Series",
+        "authors": [
+          "James S. A. Corey"
+        ],
+        "publisher": "Orbit",
+        "publishedDate": "2019-11-19",
+        "description": "For the first time in hardcover, the first three novels in James S. A. Corey's New York Times bestselling epic science fiction saga the Expanse. Now a Prime Original series. \"Interplanetary adventure the way it ought to be written.\"- George R.R. Martin Humanity has colonized the solar system, but two hundred years after migrating into space, mankind is in turmoil. When a reluctant ship's captain and washed-up detective find themselves involved in the case of a missing girl, what they discover brings our solar system to the brink of civil war, and exposes the greatest conspiracy in human history. The ExpanseLeviathan WakesCaliban's WarAbaddon's GateCibola BurnNemesis GamesBabylon's AshesPersepolis RisingTiamat's Wrath The Expanse Short FictionThe Butcher of Anderson StationGods of RiskThe ChurnThe Vital Abyss",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0316536466"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780316536462"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-FVBxAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-FVBxAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.ca/books?id=-FVBxAEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.ca/books?id=-FVBxAEACAAJ&dq=intitle:%22Leviathan+Wakes%22+inauthor:%22James+S.+A.+Corey%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Expanse_Hardcover_Boxed_Set_Leviatha.html?hl=&id=-FVBxAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "CA",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "CA",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-FVBxAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "For the first time in hardcover, the first three novels in James S. A. Corey&#39;s New York Times bestselling epic science fiction saga the Expanse."
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "kind": "books#volume",
+  "id": "RxxwnkPHlfEC",
+  "etag": "6NNgVurqhZw",
+  "selfLink": "https://www.googleapis.com/books/v1/volumes/RxxwnkPHlfEC",
+  "volumeInfo": {
+    "title": "Children of Dune",
+    "authors": [
+      "Frank Herbert"
+    ],
+    "publisher": "Penguin",
+    "publishedDate": "2008-06-03",
+    "description": "\u003cb\u003eBook Three in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time\u003cbr\u003e\u003c/b\u003e\u003cbr\u003eThe Children of Dune are twin siblings Leto and Ghanima Atreides, whose father, the Emperor Paul Muad’Dib, disappeared in the desert wastelands of Arrakis nine years ago. Like their father, the twins possess supernormal abilities—making them valuable to their manipulative aunt Alia, who rules the Empire in the name of House Atreides.\u003cbr\u003e\u003cbr\u003eFacing treason and rebellion on two fronts, Alia’s rule is not absolute. The displaced House Corrino is plotting to regain the throne while the fanatical Fremen are being provoked into open revolt by the enigmatic figure known only as The Preacher. Alia believes that by obtaining the secrets of the twins’ prophetic visions, she can maintain control over her dynasty.\u003cbr\u003e\u003cbr\u003eBut Leto and Ghanima have their own plans for their visions—and their destinies....",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "1440630518"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9781440630514"
+      }
+    ],
+    "readingModes": {
+      "text": true,
+      "image": false
+    },
+    "pageCount": 416,
+    "printedPageCount": 420,
+    "printType": "BOOK",
+    "categories": [
+      "Fiction / Science Fiction / Space Opera",
+      "Fiction / Classics",
+      "Fiction / Fantasy / Epic"
+    ],
+    "averageRating": 4.5,
+    "ratingsCount": 8,
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "2.47.50.0.preview.2",
+    "panelizationSummary": {
+      "containsEpubBubbles": false,
+      "containsImageBubbles": false
+    },
+    "imageLinks": {
+      "smallThumbnail": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70W7oDWxYTCI1jV1ocBoi1Fg8Bmj7Y6MpRAE69SMY-mxS0YI4A0fq3x0Cqyl0GGGrKf-Aq0pFljtkjNfV-cf3yJcM16Hzj6hLwB1SSMt6tgxR8c8Z7UJxZC0JqaYYm8vgF2X6m4&source=gbs_api",
+      "thumbnail": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71vnXiwqEaLk60Cka7GTQN1g9iC8oZVyPsc26aIMAH7Zin4FdZASNkYbNrrmj0oksQm0WKniV5FXl-Eo1s8vJT0gFMM65anR3X3jhc3zvA-0yShM2BS3Dl8FcxO2qQ93yrmCBJm&source=gbs_api",
+      "small": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE725EmvBoiO6f-qTFksTnS9Uj5ERcygShpeLKSlhG2U5mHPYDrKAnOQjXrHxP_JpTXdamZD0lJtQCjvPu6Xk0D4pkQYFeiC5nlZrMvEy4LOsEZEwKRLbf0BnokZypVSrb7sXkZDD&source=gbs_api",
+      "medium": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE72BDtabkCjIOfJDkfUrPBxhbnwqyVKmq_XJdxrEJUy1uEmHp0SAC8YkjOQdhuvPttpcCEw9h4s7coWJsKpQh03HFLuCqraXYsKjipjLgON_JNuNOR6q00P23pmbZYR7cCnXJXnG&source=gbs_api",
+      "large": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72sq3sibQ5WZ4rycs4AMbjfUxm769X_Vnlam9Qyoo30XIR7r6adDGsrw8ox6uVOV-NXHT9nJljHda1h_xWZTBwS_bNuItxbt55Zc3-2twwdjv_Pat06L8dfeBgo5J78FptFjNf5&source=gbs_api",
+      "extraLarge": "http://books.google.com/books/content?id=RxxwnkPHlfEC&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE70CLpDQeC3lhVhKCneMhNU44Fqh3k4eY8agEx0MEpSrypclv58Uokm1hZlvLBCw_VqYVNMv7PT94S6BmzAzDeXHXyjfo_hvLsYV5ZgI2eqXmGcWJ8fDmllf8w-Znsv60VS2PWWC&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.ca/books?id=RxxwnkPHlfEC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=RxxwnkPHlfEC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=RxxwnkPHlfEC"
+  },
+  "layerInfo": {
+    "layers": [
+      {
+        "layerId": "geo",
+        "volumeAnnotationsVersion": "25"
+      }
+    ]
+  },
+  "saleInfo": {
+    "country": "CA",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+      "amount": 11.99,
+      "currencyCode": "CAD"
+    },
+    "retailPrice": {
+      "amount": 11.99,
+      "currencyCode": "CAD"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=RxxwnkPHlfEC&rdid=book-RxxwnkPHlfEC&rdot=1&source=gbs_api",
+    "offers": [
+      {
+        "finskyOfferType": 1,
+        "listPrice": {
+          "amountInMicros": 11990000,
+          "currencyCode": "CAD"
+        },
+        "retailPrice": {
+          "amountInMicros": 11990000,
+          "currencyCode": "CAD"
+        },
+        "giftable": true
+      }
+    ]
+  },
+  "accessInfo": {
+    "country": "CA",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+      "isAvailable": true,
+      "acsTokenLink": "http://books.google.ca/books/download/Children_of_Dune-sample-epub.acsm?id=RxxwnkPHlfEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+      "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=RxxwnkPHlfEC&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+  }
+}

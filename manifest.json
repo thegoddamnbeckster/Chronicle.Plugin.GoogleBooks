@@ -1,10 +1,43 @@
-﻿{
-  "plugin_id": "chronicle.plugin.googlebooks",
-  "name": "Google Books",
-  "version": "1.0.0",
-  "author": "thegoddamnbeckster",
-  "description": "Chronicle metadata plugin for Google Books.",
-  "entry_type": "Chronicle.Plugin.GoogleBooks.GoogleBooksPlugin",
-  "min_chronicle_version": "0.6.0",
-  "supported_media_types": ["book"]
+{
+  "plugin_id":   "chronicle.plugin.googlebooks",
+  "name":        "Google Books",
+  "version":     "1.0.0",
+  "author":      "Chronicle Contributors",
+  "description": "Book and audiobook descriptions, covers, ratings and ISBNs from Google Books. Needs your own free Google Books API key, which allows about 1,000 requests a day, so a large library fills in over days. A third source beside Hardcover and Open Library; it has no author or series information.",
+  "min_chronicle_version": "0.7.0",
+  "entry_type":  "Chronicle.Plugin.GoogleBooks.GoogleBooksMetadataProvider",
+  "sourceUrls": [
+    { "match": "^googlebooks:([A-Za-z0-9_-]+)$", "url": "https://books.google.com/books?id=$1" }
+  ],
+  "iconUrl":     "https://books.google.com/favicon.ico",
+  "brandColorLight": "#1967D2",
+  "brandColorDark":  "#8AB4F8",
+  "fixMatchHint": "Enter a Google Books volume id (for example RxxwnkPHlfEC, with or without googlebooks:), a books.google.com address, or an ISBN-10 or ISBN-13.",
+  "supported_media_types": ["books", "audiobooks"],
+  "background_tasks": [
+    {
+      "task_id":         "fetch-missing-metadata",
+      "display_name":    "Fetch Missing Book Metadata (Google Books)",
+      "description":     "Looks up books and audiobooks Google Books has not been asked about yet. Stops when the day's Google quota is used up and carries on the next day.",
+      "default_cron":    "50 2 * * *",
+      "default_enabled": true
+    },
+    {
+      "task_id":         "resync-all-metadata",
+      "display_name":    "Re-sync All Book Metadata (Google Books)",
+      "description":     "Fetches every Google Books record again. Uses about two requests a book, so on a large library it takes weeks of daily quota.",
+      "default_cron":    "20 3 * * 0",
+      "default_enabled": false
+    }
+  ],
+  "settings": [],
+  "rating_sources": [
+    {
+      "key": "googlebooks",
+      "display_name": "Google Books",
+      "stored_scale": 5,
+      "scale": 5,
+      "attribution": "Ratings and book data powered by Google."
+    }
+  ]
 }
