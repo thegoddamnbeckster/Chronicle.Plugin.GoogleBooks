@@ -1,7 +1,7 @@
 {
   "plugin_id":   "chronicle.plugin.googlebooks",
   "name":        "Google Books",
-  "version":     "1.0.0",
+  "version":     "1.0.1",
   "author":      "Chronicle Contributors",
   "description": "Book and audiobook descriptions, covers, ratings and ISBNs from Google Books. Needs your own free Google Books API key, which allows about 1,000 requests a day, so a large library fills in over days. A third source beside Hardcover and Open Library; it has no author or series information.",
   "min_chronicle_version": "0.7.0",

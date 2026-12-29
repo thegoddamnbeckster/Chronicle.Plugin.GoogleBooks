@@ -138,9 +138,10 @@ public sealed class GoogleBooksMetadataProvider : IMetadataProvider, IDisposable
         // Add Media: a person typed something and picks from a list.
         var typed = context.HierarchyLevel == 0 && !context.IsRealHierarchyPosition && context.ParentName is null;
         if (!typed && context.HierarchyLevel == 0) return [];                               // an author
-        if (context.HierarchyLevel == 1 && context.ChildCount is > 0) return [];            // a series
+        // A series: it has books under it. Chronicle names them and may send no count.
+        if (context.HierarchyLevel == 1 && (context.ChildCount is > 0 || context.ChildNames is { Count: > 0 })) return [];
 
-        var title = TextRules.StripYearSuffix(context.Name);
+        var title = TextRules.LibraryTitle(context.Name);
         if (title.Length == 0) return [];
 
         if (typed && _client is null)
@@ -226,6 +227,10 @@ public sealed class GoogleBooksMetadataProvider : IMetadataProvider, IDisposable
         if (!string.Equals(title, metadata.Title, StringComparison.OrdinalIgnoreCase)
             && !metadata.AlternateNames.Contains(title, StringComparer.OrdinalIgnoreCase))
             metadata.AlternateNames.Add(title);
+        // Chronicle checks the result against the item's own name, which may carry more than the title.
+        if (!metadata.AlternateNames.Contains(context.Name, StringComparer.OrdinalIgnoreCase)
+            && !string.Equals(context.Name, metadata.Title, StringComparison.OrdinalIgnoreCase))
+            metadata.AlternateNames.Add(context.Name);
         // The full record must still be this book: Google's search result can name it differently.
         var score = Math.Min(best.Score, Matchers.ScoreBook(full, query));
         return [new ScoredCandidate(metadata, score, "title and author match")];

@@ -56,6 +56,29 @@ public class MatchingTests
     }
 
     [Fact]
+    public async Task ASeries_WithBooksUnderIt_IsNotLookedUp()
+    {
+        // Chronicle names the children but sends no child count. "Laundry Files" was matched to a role-playing book.
+        var fake = Library(Volume("aaaaaaaaaaaa", "Laundry Files", "Charles Stross"));
+        var found = await new GoogleBooksMetadataProvider(fake.Client()).SearchAsync(new("Laundry Files", ParentName: "Charles Stross",
+            HierarchyLevel: 1, ChildNames: ["Overtime"], MediaTypeName: "audiobooks", IsRealHierarchyPosition: true));
+        Assert.Empty(found);
+        Assert.Empty(fake.Requests);
+    }
+
+    [Fact]
+    public async Task ATitleWithTheYearInTheMiddle_IsSearchedByItsName()
+    {
+        const string library = "Bellwether: (1996) - Bellwether";
+        var fake = Library(Volume("aaaaaaaaaaaa", "Bellwether", "Connie Willis", ",\"subtitle\":\"A Novel\""));
+        var found = await new GoogleBooksMetadataProvider(fake.Client()).SearchAsync(new(library, ParentName: "Connie Willis",
+            HierarchyLevel: 1, MediaTypeName: "audiobooks", IsRealHierarchyPosition: true));
+        Assert.True(found[0].Score >= 50);
+        // Chronicle checks the result against the item's own name.
+        Assert.Contains(library, found[0].Metadata.AlternateNames);
+    }
+
+    [Fact]
     public async Task ATypedTitle_PutsTheExactTitleFirst()
     {
         var fake = Library(Volume("aaaaaaaaaaaa", "A Game of Thrones: The Graphic Novel", "George R. R. Martin"),

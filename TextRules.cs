@@ -62,6 +62,18 @@ internal static partial class TextRules
         @"(\s*[,:;-]?\s*\(?\s*\b(part|book|volume|vol\.?|episode|chapter|no\.?|tome|tomo|livre|libro|band|buch|deel|volumen)\s*(\d+|[ivxlc]+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s*\)?|\s*#\s*\d+(\.\d+)?|\s+n[º°o]\.?\s*\d+)\s*$",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
+    /// <summary>
+    /// The book's title in a library name: "Bellwether: (1996) - Bellwether" is "Bellwether", and a trailing "(YYYY)"
+    /// is dropped. Folder-scanned names put a label and the year before the title.
+    /// </summary>
+    public static string LibraryTitle(string? name)
+    {
+        var m = LabelledYear.Match((name ?? "").Trim());
+        return StripYearSuffix(m.Success ? m.Groups["title"].Value : name);
+    }
+
+    private static readonly Regex LabelledYear = new(@":\s*\((19|20)\d\d\)\s*-\s+(?<title>\S.*)$", RegexOptions.Compiled);
+
     /// <summary>The title with a trailing "(YYYY)" removed. The library carries them: "Ubik (1969)".</summary>
     public static string StripYearSuffix(string? title) => YearSuffix().Replace((title ?? "").Trim(), "").Trim();
 
